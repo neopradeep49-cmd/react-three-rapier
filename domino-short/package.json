@@ -1,0 +1,35 @@
+{
+  "name": "domino-short",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "45 s vertical YouTube Short: a 400+ domino chain with synced sound (three.js + React Three Fiber + Rapier)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4174 --strictPort",
+    "bake": "node scripts/bake.mjs",
+    "render": "node scripts/render.mjs",
+    "audio": "python3 scripts/audio.py",
+    "all": "npm run build && npm run bake && npm run render && npm run audio"
+  },
+  "dependencies": {
+    "@fontsource/baloo-2": "5.1.1",
+    "@react-three/drei": "10.0.1",
+    "@react-three/fiber": "9.0.4",
+    "@react-three/postprocessing": "3.0.4",
+    "@react-three/rapier": "2.2.0",
+    "postprocessing": "6.37.0",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "three": "0.172.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.8",
+    "@types/react-dom": "19.0.3",
+    "@types/three": "0.172.0",
+    "@vitejs/plugin-react": "4.3.4",
+    "typescript": "5.7.3",
+    "vite": "6.0.11"
+  }
+}
