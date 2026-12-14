@@ -1,0 +1,30 @@
+{
+  "name": "governor-short",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "60 s vertical YouTube Short: how a hydro turbine's oil pressure governor holds 50 Hz (three.js + React Three Fiber + Rapier)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "render": "node scripts/render.mjs"
+  },
+  "dependencies": {
+    "@fontsource/baloo-2": "5.1.1",
+    "@react-three/drei": "10.0.1",
+    "@react-three/fiber": "9.0.4",
+    "@react-three/rapier": "2.2.0",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "three": "0.172.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.8",
+    "@types/react-dom": "19.0.3",
+    "@types/three": "0.172.0",
+    "@vitejs/plugin-react": "4.3.4",
+    "typescript": "5.7.3",
+    "vite": "6.0.11"
+  }
+}
