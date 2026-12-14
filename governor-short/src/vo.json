@@ -1,0 +1,82 @@
+[
+  {
+    "from": 0.3,
+    "to": 2.6,
+    "text": "The whole valley just switched on its lights."
+  },
+  {
+    "from": 2.6,
+    "to": 4.9,
+    "text": "So why didn't the frequency crash?"
+  },
+  {
+    "from": 5.2,
+    "to": 8.6,
+    "text": "More load is like more people pulling the rope."
+  },
+  {
+    "from": 8.6,
+    "to": 12.4,
+    "text": "The turbine slows down, and frequency drops below 50 hertz."
+  },
+  {
+    "from": 12.4,
+    "to": 14.9,
+    "text": "Lights flicker, motors struggle."
+  },
+  {
+    "from": 15.3,
+    "to": 18.6,
+    "text": "Meet Gopal, the flyball governor."
+  },
+  {
+    "from": 18.6,
+    "to": 23.4,
+    "text": "Slower spin, his balls drop in, and that nudges a tiny pilot valve."
+  },
+  {
+    "from": 23.4,
+    "to": 27.0,
+    "text": "Tiny valve, but it opens the door for me!"
+  },
+  {
+    "from": 27.0,
+    "to": 29.9,
+    "text": "I'm Bindu, a drop of high-pressure oil."
+  },
+  {
+    "from": 30.3,
+    "to": 34.2,
+    "text": "High-pressure oil from the accumulator shoves the servomotor piston."
+  },
+  {
+    "from": 34.2,
+    "to": 39.0,
+    "text": "It rotates the gate ring, and every wicket gate opens wider."
+  },
+  {
+    "from": 39.0,
+    "to": 44.8,
+    "text": "More water, more torque, more speed!"
+  },
+  {
+    "from": 45.2,
+    "to": 49.4,
+    "text": "But wait! Without feedback the gates would overshoot and hunt."
+  },
+  {
+    "from": 49.4,
+    "to": 54.8,
+    "text": "The restoring linkage re-centres the pilot valve, so the gates stop exactly where they're needed."
+  },
+  {
+    "from": 55.2,
+    "to": 57.0,
+    "text": "Back to fifty hertz."
+  },
+  {
+    "from": 57.0,
+    "to": 59.8,
+    "text": "Small valve, big oil, huge gates!"
+  }
+]
